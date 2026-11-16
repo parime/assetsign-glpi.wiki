@@ -124,4 +124,4 @@ de GitHub). Les assistants de code trouveront ces consignes dans [AGENTS.md](htt
 
 ## Licence
 
-[GPL-3.0-only](https://github.com/parime/assetsign-glpi/blob/main/LICENSE), conformément aux conventions des plugins GLPI.
+[GPL-3.0-or-later](https://github.com/parime/assetsign-glpi/blob/main/LICENSE) (GNU GPL version 3 ou ultérieure), conformément aux conventions des plugins GLPI.

@@ -123,4 +123,4 @@ button). Coding assistants will find these rules in [AGENTS.md](https://github.c
 
 ## License
 
-[GPL-3.0-only](https://github.com/parime/assetsign-glpi/blob/main/LICENSE), in line with GLPI plugin conventions.
+[GPL-3.0-or-later](https://github.com/parime/assetsign-glpi/blob/main/LICENSE) (GNU GPL version 3 or later), in line with GLPI plugin conventions.
