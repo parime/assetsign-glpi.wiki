@@ -9,10 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.31.2] - 2026-11-30
+
 ### Changed
 
 - PHPStan 2.3.7 (outil de développement) : trois tests redondants retirés dans les fonctions d'envoi
   de fichier (document de fiche, logo, document de mouvement). Aucun changement de comportement.
+- signature_pad 5.1.5 : bibliothèque de signature embarquée mise à jour (fichier du paquet npm officiel,
+  empreinte vérifiée contre `package-lock.json`).
 
 ## [2.31.1] - 2026-11-27
 
