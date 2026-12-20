@@ -19,9 +19,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   une entité inexistante ; le déclarant ne choisit rien et le matériel ne change pas d'entité.
   Sans profil sur l'entité choisie, GLPI ne l'ajoute pas comme demandeur : son nom est écrit dans
   la description, aucun droit ne lui est donné.
+- Le même réglage, renommé « Entité des tickets du plugin », s'applique à **tous** les tickets
+  ouverts par AssetSign (#456) : arrivée, départ, matériel non rendu au contrôle du retour, prêt en
+  retard, écart signalé sur une attestation, charte non signée à l'échéance. Par défaut, « Entité
+  d'origine (déclarant ou dossier) » : chaque ticket reste dans l'entité de son dossier, rien ne
+  change. Les dossiers et le matériel gardent leur entité. Toute personne que GLPI n'ajoute pas au
+  ticket faute de profil sur l'entité (demandeur, personne concernée, technicien) est nommée dans
+  la description ; aucun droit n'est donné. Sur une attestation, le lien vers le ticket n'est
+  proposé qu'à qui peut l'ouvrir, le numéro reste affiché.
 
 ### Fixed
 
+- Ticket de départ sans date de départ : le titre n'affiche plus « (départ le ) » vide.
 - Onglet « AssetSign » des profils : un administrateur GLPI (droit « Configuration » en
   modification) le voit toujours, même sans droit AssetSign. Avec des profils renommés à
   l'installation, plus personne ne recevait les droits du plugin ni ne pouvait les accorder,
@@ -36,6 +45,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   d'« Admin » et « Technician » ne change pas, et aucun autre profil ne reçoit de droit. Pour
   rejouer l'installation sur une instance déjà installée : `php bin/console plugin:install
   assetsign --force`, puis `php bin/console plugin:activate assetsign`.
+
+### Changed
+
+- signature_pad 5.1.9 : bibliothèque de signature embarquée mise à jour (fichier du paquet npm officiel,
+  empreinte vérifiée contre `package-lock.json`). Correctif amont uniquement (le dernier segment d'un
+  trait est maintenant dessiné jusqu'au dernier point), aucun changement d'API.
 
 ## [2.34.0] - 2026-12-16
 
