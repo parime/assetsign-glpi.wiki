@@ -87,11 +87,11 @@ Arrivées et départs du personnel : en plus des droits AssetSign, le profil a b
 
 ## Aperçu
 
-**La fiche d'une remise, côté technicien** - statut, observations, état des lieux visuel avec repères de dommage, accessoires remis :
+**La fiche d'une remise, côté technicien** - observations et état des lieux visuel avec repères de dommage :
 
-![Fiche de remise avec état des lieux visuel et accessoires](https://raw.githubusercontent.com/parime/assetsign-glpi/main/docs/screenshots/assetsign-fiche.png)
+![Fiche de remise : observations et état des lieux visuel](https://raw.githubusercontent.com/parime/assetsign-glpi/main/docs/screenshots/assetsign-fiche.png)
 
-**La page de signature, côté bénéficiaire** - consultation du PDF, état des lieux visuel, remarque libre, signature à l'écran :
+**La page de signature, côté bénéficiaire** - consultation du PDF, remarque libre, signature à l'écran tracée ou tapée :
 
 ![Page de signature côté bénéficiaire](https://raw.githubusercontent.com/parime/assetsign-glpi/main/docs/screenshots/sign-page.png)
 
